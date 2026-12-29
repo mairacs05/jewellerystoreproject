@@ -1,0 +1,15 @@
+includes/config.local.php
+.env
+*.log
+logs/*
+!logs/.htaccess
+assets/media/simora-intro-original.mp3
+*.zip
+README_CLEAN_CODE.md
+# Obsolete local repair scripts should not be committed.
+fix_media.php
+api/check_assets.php
+database/setup.php
+database/update_catalog.php
+Thumbs.db
+.DS_Store
